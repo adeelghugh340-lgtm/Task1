@@ -1,0 +1,54 @@
+.ghugh{
+background-color: aliceblue;
+height: 50px;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.manue{
+background-color: aliceblue;
+margin-top: 7px;
+margin-bottom: 10px;
+  height: 50px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.content{
+  width: 200px;
+  height: 300px;
+ background-color: aliceblue;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.main{
+width: 645px;
+height: 300px;
+  background-color: aliceblue;
+  margin-left: 7px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.conten{
+   width: 200px;
+  height: 300px;
+ background-color: aliceblue;
+  margin-left: 7px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.foot{
+
+background-color: aliceblue;
+ margin-top: 10px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+}
